@@ -1,9 +1,4 @@
-##  Summary of the Project
-
-Text right here............
-
-
-## Team
+## Team Members & Roles
 
 <table>
  <tr>
