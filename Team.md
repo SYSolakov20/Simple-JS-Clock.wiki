@@ -1,4 +1,4 @@
-## Team Members & Roles
+## 🙍‍♂️ Team Members & Roles
 
 <table>
  <tr>
