@@ -1,6 +1,7 @@
-![Main logo](https://user-images.githubusercontent.com/85336774/158459775-aef60e96-19fe-4b09-ab84-d177eee9295f.png)
+![Frame 7](https://user-images.githubusercontent.com/85336774/158622798-74b8ef03-a4a5-4794-ad0b-b616143cf7c1.png)
 
 <hr>
+
 
 
 
